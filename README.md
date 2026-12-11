@@ -1,28 +1,28 @@
 # V-Class Submit
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white" alt="Compose" />
-  <img src="https://img.shields.io/badge/Retrofit-48B96D?style=flat&logoColor=white" alt="Retrofit" />
-  <img src="https://img.shields.io/badge/Moodle-FF7800?style=flat&logo=moodle&logoColor=white" alt="Moodle" />
-  <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT" />
-</p>
+[![Lisensi MIT](https://img.shields.io/github/license/rsvmusabb/vclass-submit)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/rsvmusabb/vclass-submit)](https://github.com/rsvmusabb/vclass-submit/stargazers)
+[![Forks](https://img.shields.io/github/forks/rsvmusabb/vclass-submit)](https://github.com/rsvmusabb/vclass-submit/network/members)
 
 <p align="center">
   <b>Moodle assignment submission library for Android</b><br/>
   Kotlin + Jetpack Compose + Retrofit. File upload, draft save, and grading submission.
 </p>
 
+<p align="center">
+  Built for Android apps that need to submit assignments to Moodle without rewriting the web service integration from scratch. One ViewModel covers the full flow, from picking a file to a final graded submission.
+</p>
+
 ---
 
 ## Features
 
-- **File Upload** — Upload assignment files via Moodle `webservice/upload.php`
-- **Draft Submission** — Save submission drafts with file attachments
-- **Final Submission** — Submit for grading with confirmation
-- **Re-Submit** — Overwrite existing submissions when permitted
-- **Periodic Refresh** — Auto-refresh status every 10 seconds
-- **Revert to Draft** — Revert submitted assignments (server-dependent)
+- **File Upload**: Upload assignment files via Moodle `webservice/upload.php`
+- **Draft Submission**: Save submission drafts with file attachments
+- **Final Submission**: Submit for grading with confirmation
+- **Resubmit**: Overwrite existing submissions when permitted
+- **Periodic Refresh**: Auto refresh status every 10 seconds
+- **Revert to Draft**: Revert submitted assignments when the server allows it
 
 ---
 
@@ -132,7 +132,7 @@ Select file → uploadFile() → itemid
            → selectAssignment() → refresh
 ```
 
-## Re-Submit Flow
+## Resubmit Flow
 
 ```
 Tap "Re-submit (no new file)"
