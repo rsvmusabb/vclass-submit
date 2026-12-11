@@ -1,8 +1,16 @@
 # V-Class Submit
 
-[![Lisensi MIT](https://img.shields.io/github/license/rsvmusabb/vclass-submit)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/rsvmusabb/vclass-submit)](https://github.com/rsvmusabb/vclass-submit/stargazers)
-[![Forks](https://img.shields.io/github/forks/rsvmusabb/vclass-submit)](https://github.com/rsvmusabb/vclass-submit/network/members)
+<p align="center">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF" alt="Kotlin">
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
+  <img src="https://img.shields.io/github/last-commit/rsvmusabb/vclass-submit" alt="Last commit">
+  <img src="https://img.shields.io/github/repo-size/rsvmusabb/vclass-submit" alt="Repo size">
+  <img src="https://img.shields.io/github/license/rsvmusabb/vclass-submit" alt="Lisensi MIT">
+</p>
+
+<p align="center"><i>File upload · Draft save · Grading submission · Resubmit</i></p>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle,github,md" alt="Tech"></p>
 
 <p align="center">
   <b>Moodle assignment submission library for Android</b><br/>
@@ -12,8 +20,6 @@
 <p align="center">
   Built for Android apps that need to submit assignments to Moodle without rewriting the web service integration from scratch. One ViewModel covers the full flow, from picking a file to a final graded submission.
 </p>
-
----
 
 ## Features
 
