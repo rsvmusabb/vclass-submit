@@ -56,3 +56,5 @@ private val userId = 1234
 3. Use HTTPS for all requests
 4. Restrict web service permissions to minimum required
 5. Rotate tokens periodically
+6. Keep HTTP logging off in production builds; the token is sent as a query parameter, so body-level logging would expose it and uploaded file contents in logcat
+
