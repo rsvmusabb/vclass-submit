@@ -123,7 +123,7 @@ Copy source files into your project, then configure:
 | `token`    | `MoodleRepository.kt` | Moodle WS token     |
 | `userId`   | `MoodleRepository.kt` | Your Moodle user ID |
 
-> **Security**: Never hardcode credentials in production. Use `BuildConfig` fields or a credential manager.
+> **Security**: Never hardcode credentials in production. Use `BuildConfig` fields or a credential manager. HTTP logging in `RetrofitClient` is off by default because the Moodle token travels as a query parameter and uploads carry file contents; if you enable it locally, keep the level at `HEADERS` so the built-in redaction can mask the token, and never use `BODY`.
 
 See [docs/CONFIGURATION.md](docs/CONFIGURATION.md) for Moodle web service setup.
 
@@ -159,3 +159,4 @@ Tap "Re-submit (no new file)"
 ## License
 
 [MIT License](LICENSE)
+
